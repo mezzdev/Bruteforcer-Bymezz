@@ -18,7 +18,7 @@ print(logo)
 print("")
 
 while True:
-    url = input("Target URL: ").strip()
+    url = input("Target URL : ").strip()
 
     if url.startswith(("http://", "https://")):
         break
@@ -26,7 +26,7 @@ while True:
     print("[-] URL must start with http:// or https://")
 
 wordlist_path = input("Wordlist Path : ").strip()
-username = input("Username: ").strip()
+username = input("Username : ").strip()
 
 try:
     with open(wordlist_path, 'r') as file:
