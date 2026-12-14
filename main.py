@@ -41,7 +41,7 @@ def tentative_login(url, username, password):
         'password': password
     }
     response = requests.post(url, data=data)
-    return response.status_code
+    return response.status_code == 200
 
 found_passwords = []
 
