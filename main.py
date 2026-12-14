@@ -61,4 +61,5 @@ if found_passwords:
     for password in found_passwords:
         print(f" - {password}")
 else:
-    print("\n[NOTFOUND]")
+    print("")
+    print("[NOTFOUND]")
