@@ -1,7 +1,6 @@
 import sys
 import requests
 import os
-import subprocess
 
 logo = r"""
 --------------------------
