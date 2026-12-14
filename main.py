@@ -10,7 +10,7 @@ logo = r"""
  / / / / / /  __/ / /_/ /_
 /_/ /_/ /_/\___/ /___/___/
 
---------------------------
+-------------------------
 """
 
 os.system("cls")
@@ -46,8 +46,13 @@ def tentative_login(url, username, password):
 
 found_passwords = []
 
+os.system("cls")
+print(logo)
+print("")
+
+print("Trying..")
+
 for password in wordlist:
-    print(f"Trying {password}...")
     if tentative_login(url, username, password):
         found_passwords.append(password)
         print(f"[FOUND] {password}")
